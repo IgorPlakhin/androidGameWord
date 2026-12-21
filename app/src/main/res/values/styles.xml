@@ -1,0 +1,13 @@
+<resources>
+    <!-- Обычный размер (по умолчанию) -->
+    <style name="TextNormal">
+        <item name="android:textSize">16sp</item>
+        <item name="android:lineHeight">22sp</item>
+    </style>
+
+    <!-- Крупный размер -->
+    <style name="TextLarge">
+        <item name="android:textSize">20sp</item>
+        <item name="android:lineHeight">28sp</item>
+    </style>
+</resources>
